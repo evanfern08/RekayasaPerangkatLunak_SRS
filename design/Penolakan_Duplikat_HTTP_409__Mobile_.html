@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penolakan Duplikat HTTP 409 (Mobile) — Politeknik Negeri Malang</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6d357319c9b012b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E2A78',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#16205C',
+        'primary-container': '#E8EBF8',
+        'on-primary-container': '#121A4D',
+        'accent': '#E8761A',
+        'on-accent': '#1B1B20',
+        'accent-container': '#FFF1E5',
+        'on-accent-container': '#743500',
+        'surface': '#FFFFFF',
+        'on-surface': '#1B1B20',
+        'surface-container': '#F5F6FA',
+        'on-surface-container': '#1B1B20',
+        'surface-container-high': '#EAECEF',
+        'on-surface-variant': '#525466',
+        'outline': '#CBD0DC',
+        'outline-strong': '#8C92A4',
+        'success': '#1F9D55',
+        'on-success': '#072815',
+        'success-container': '#E7F7EE',
+        'on-success-container': '#0E5A2E',
+        'warning': '#F5A623',
+        'on-warning': '#241600',
+        'warning-container': '#FEF5E4',
+        'on-warning-container': '#734600',
+        'error': '#D64545',
+        'on-error': '#1B0404',
+        'error-strong': '#B32B2B',
+        'on-error-strong': '#FFFFFF',
+        'error-container': '#FDECEC',
+        'on-error-container': '#8C1D1D',
+        'info': '#2F6FED',
+        'on-info': '#01040C',
+        'info-container': '#EBF2FE',
+        'on-info-container': '#16429E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Mobile Top Bar -->
+    <header class="bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="px-lg h-16 flex items-center justify-between gap-sm">
+        <div class="flex items-center gap-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqDnuUbHrPIsZwCIU3wdIMiT1oe5eBCC5POuXA99p32hyfJJUKhoiDLJ0_EJxGInOuruzx2SCM6YcNafKas2O9l-Qhk8rys-J9xMei4JdWqaxWGYW45x-JtnIvRVMQ2P3kEJp1YUDo-Ygg36o2lakXFbZjsq7OK-CeylwEgvJpdpkmmStGSjaOyT1IuhXPbvt1AnshUkKd9_zxEAemdPCwTUooZSGzk38fIZ1qo3XYSiMdD2eJhgqB" alt="Logo Polinema" class="w-8 h-8 rounded-sm object-cover border border-outline" data-stitch-original-src="9aab5686cef79211===../../images/polinema_logo.jpg">
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-primary" data-design-text-token="label-lg">Pengajuan Beasiswa</span>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Evan Fernanda • 254107060128</span>
+          </div>
+        </div>
+        <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">EF</div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-lg py-lg pb-28 flex flex-col gap-lg">
+      <!-- Top Banner Duplicate Alert (HTTP 409) -->
+      <section role="alert" class="w-full rounded-md bg-error-container border border-error/40 border-l-4 border-l-error p-lg shadow-sm flex flex-col gap-md">
+        <div class="flex items-start gap-md">
+          <span class="material-symbols-outlined text-headline-md text-error shrink-0" aria-hidden="true">warning</span>
+          <div class="flex flex-col gap-xs">
+            <h1 class="font-headline text-title-md text-on-error-container" data-design-text-token="title-md">Pengajuan Ditolak: Anda Sudah Mengajukan</h1>
+            <p class="font-body text-body-sm text-on-error-container" data-design-text-token="body-sm">
+              Anda sudah mengajukan beasiswa pada periode P-2026-1. Satu mahasiswa hanya dapat mengajukan satu kali per periode.
+            </p>
+            <span class="inline-flex self-start items-center px-sm py-xs rounded-sm bg-surface text-on-error-container border border-error/30 font-label text-label-md" data-design-text-token="label-md">Kode: PENGAJUAN_DUPLIKAT</span>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-sm pt-xs border-t border-error/20">
+          <a href="../status-pengajuan-desktop/StatusPengajuan.html" class="font-label text-label-lg text-primary underline" data-design-text-token="label-lg">Lihat Pengajuan Saya</a>
+          <button type="button" class="font-label text-label-lg text-on-error-container" data-design-text-token="label-lg">Tutup</button>
+        </div>
+      </section>
+
+      <!-- Compact Summary Card of Existing Application -->
+      <section class="rounded-md bg-surface border border-outline p-lg shadow-sm flex items-center gap-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2FwiGGB6R39bDusGG4eMneJbLDC3vPdn2RuwGTDEC00A8PFyB1JBa9zBAOv7XOJlAKB0OoWfQY20MCGaKaPUo-ipUlQawc9MI005d3LspV6jtc5UQLM9Xy2TM5mfRhZPM8S6oHkeycMPy06tqz67MuMhN3NbrNTzH0NkhclIUrM1hswtQ2aE023b5nqRQir4PB7YUtubJIyX5eO0awftDmWfHZILmt1w5w3kSn95tDF4PX_EyYKoaxrGDwjKDChpZX30iUQ" alt="Ilustrasi dokumen duplikat" class="w-16 h-14 rounded-sm object-cover border border-outline shrink-0" data-stitch-original-src="625681572c9381f4===../../images/duplicate_docs_illustration.jpg">
+        <div class="flex flex-col gap-xs min-w-0">
+          <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">PGJ-2026-000123</span>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">15 November 2026</span>
+          <span class="inline-flex self-start items-center gap-xs px-sm py-xs rounded-full bg-warning-container text-on-warning-container border border-warning/40 font-label text-label-md" data-design-text-token="label-md">Menunggu Verifikasi</span>
+        </div>
+      </section>
+
+      <!-- Form Data Kept -->
+      <section class="rounded-md bg-surface-container border border-outline p-lg flex flex-col gap-md">
+        <label class="flex flex-col gap-xs">
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Jenis Beasiswa</span>
+          <select class="w-full px-md py-md rounded-md bg-surface text-on-surface border border-outline font-body text-body-md">
+            <option value="ppa" selected>Beasiswa PPA</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-xs">
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">IPK Terakhir</span>
+          <input type="number" step="0.01" value="3.82" class="w-full px-md py-md rounded-md bg-surface text-on-surface border border-outline font-body text-body-md tabular-nums">
+        </label>
+        <label class="flex flex-col gap-xs">
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Penghasilan Orang Tua / Bulan</span>
+          <div class="relative flex items-center">
+            <span class="absolute left-md font-label text-label-lg text-on-surface-variant" aria-hidden="true">Rp</span>
+            <input type="text" value="3.250.000" class="w-full pl-2xl pr-md py-md rounded-md bg-surface text-on-surface border border-outline font-body text-body-md tabular-nums">
+          </div>
+        </label>
+      </section>
+    </main>
+
+    <!-- Bottom Disabled Submit Bar -->
+    <div class="mt-auto bg-surface border-t border-outline p-lg flex items-center gap-md shadow-sm">
+      <button type="button" class="px-lg py-md rounded-md bg-surface text-on-surface border border-outline font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Batal</button>
+      <button type="button" disabled class="flex-1 px-lg py-md rounded-md bg-surface-container-high text-on-surface-variant border border-outline font-label text-label-lg cursor-not-allowed whitespace-nowrap" data-design-text-token="label-lg">Ajukan Beasiswa</button>
+    </div>
+  </div>
+
+
+</body></html>

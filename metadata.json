@@ -1,0 +1,6 @@
+{
+  "name": "Pengajuan Beasiswa — Politeknik Negeri Malang",
+  "description": "Portal pengajuan dan pemantauan status beasiswa mahasiswa Politeknik Negeri Malang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
